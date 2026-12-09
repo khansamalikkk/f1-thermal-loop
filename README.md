@@ -23,4 +23,3 @@ At the common 600 s sample, battery and inverter temperatures respectively are *
 - [Case comparison CSV](validation/case_comparison.csv) reports values derived from the saved simulation exports at 600 s and at the longer run endpoints.
 - [Analytical checks](validation/analytical_checks.md) compare the exports with hydraulic and thermal balances.
 - [References](references/README.md) links to the software and component documentation.
-

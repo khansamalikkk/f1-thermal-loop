@@ -1,0 +1,21 @@
+# OpenModelica simulation products
+/build/
+*.mat
+*_res.csv
+*_res.plt
+*_init.xml
+*_info.json
+*_external_functions.json
+*.fmu
+*.log
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+
+# Operating system and editor metadata
+Thumbs.db
+.DS_Store
+*.bak
+*~

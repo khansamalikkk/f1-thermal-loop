@@ -1,0 +1,8 @@
+# Preserve the original bytes of the archived Modelica sources and CSV exports.
+/models/*.mo -text
+/results/**/*.csv -text
+
+*.md text eol=lf
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+/validation/case_comparison.csv text eol=lf
